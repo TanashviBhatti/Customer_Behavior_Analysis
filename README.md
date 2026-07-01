@@ -37,29 +37,6 @@ This project demonstrates an end-to-end Data Analytics workflow using Python, SQ
 | Power BI | Dashboard Creation |
 | Jupyter Notebook | Development Environment |
 
-# 📁 Project Structure
-
-Data-Analytics-Project/
-│
-├── data/
-│   ├── raw_data.csv
-│   └── cleaned_data.csv
-│
-├── notebooks/
-│   └── Data_Analysis.ipynb
-│
-├── sql/
-│   ├── schema.sql
-│   ├── queries.sql
-│   └── views.sql
-│
-├── dashboard/
-│   └── Dashboard.pbix
-│
-├── requirements.txt
-└── README.md
-
-
 # 🔄 Project Workflow
 
 ### 1. Data Collection
