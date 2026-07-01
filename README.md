@@ -37,6 +37,27 @@ This project demonstrates an end-to-end Data Analytics workflow using Python, SQ
 | Power BI | Dashboard Creation |
 | Jupyter Notebook | Development Environment |
 
+# 📁 Project Structure
+
+```
+Data-Analytics-Project/
+│
+├── data/
+│   ├── raw_data.csv
+│   └── cleaned_data.csv
+│
+├── notebooks/
+│   └── Data_Analysis.ipynb
+│
+├── sql/
+│   ├── schema.sql
+│   ├── queries.sql
+│   └── views.sql
+│
+├── dashboard/
+│   └── Dashboard.pbix
+└── README.md
+```
 # 🔄 Project Workflow
 
 ### 1. Data Collection
@@ -94,3 +115,81 @@ The Power BI dashboard includes:
 - Category-wise Analysis
 - Top Performing Products
 - Interactive Filters
+
+# 🚀 How to Run
+
+## Clone the repository
+
+```bash
+git clone <repository url>
+```
+
+## Navigate to the project folder
+
+```bash
+cd Data-Analytics-Project
+```
+
+## Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+## Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+Open:
+
+```
+notebooks/Customer_shopping_behaviour_analysis.ipynb
+```
+
+Run all cells.
+
+---
+
+# 📦 Requirements
+
+```
+Python 3.x
+Pandas
+NumPy
+Matplotlib
+Seaborn
+SQLAlchemy
+psycopg2
+Power BI Desktop
+Jupyter Notebook
+```
+Install using:
+
+```bash
+pip install pandas numpy matplotlib seaborn sqlalchemy psycopg2
+```
+
+---
+# 📚 Skills Demonstrated
+
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- SQL Querying
+- Database Management
+- Power BI Dashboard Development
+- Business Intelligence
+- Report Writing
+- Data Storytelling
+
+---
+
+# 📌 Future Improvements
+
+- Automate data ingestion
+- Build predictive machine learning models
+- Deploy dashboards online
+- Integrate real-time database updates
+- Create automated reporting pipelines
